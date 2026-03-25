@@ -1,4 +1,21 @@
-const API = "http://localhost:5000/api";
+function resolveApiBase() {
+  if (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1") {
+    return "http://localhost:5000/api";
+  }
+
+  const manualOverride = window.localStorage.getItem("streetlink_api_base");
+  if (manualOverride) {
+    return manualOverride.replace(/\/$/, "");
+  }
+
+  if (window.location.hostname.includes("frontend")) {
+    return `https://${window.location.hostname.replace("frontend", "backend")}/api`;
+  }
+
+  return "https://streetlink-backend.vercel.app/api";
+}
+
+const API = resolveApiBase();
 
 function getToken() {
   return localStorage.getItem("token");

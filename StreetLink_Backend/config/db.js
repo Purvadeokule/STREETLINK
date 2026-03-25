@@ -3,13 +3,32 @@ const bcrypt = require("bcryptjs");
 
 const dbName = process.env.DB_NAME || "streetlink";
 
+function buildSslConfig() {
+  if (process.env.DB_SSL !== "true") {
+    return undefined;
+  }
+
+  if (process.env.DB_SSL_CA) {
+    return {
+      rejectUnauthorized: false,
+      ca: process.env.DB_SSL_CA.replace(/\\n/g, "\n"),
+    };
+  }
+
+  return {
+    rejectUnauthorized: false,
+  };
+}
+
 const pool = mysql.createPool({
   host: process.env.DB_HOST,
+  port: Number(process.env.DB_PORT || 3306),
   user: process.env.DB_USER,
   password: process.env.DB_PASSWORD,
   database: dbName,
   waitForConnections: true,
   connectionLimit: 10,
+  ssl: buildSslConfig(),
 });
 
 async function columnExists(tableName, columnName) {

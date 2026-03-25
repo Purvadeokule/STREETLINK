@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StreetLink | Dashboard</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="dashboard-shell">
+    <header class="dashboard-topbar">
+      <div>
+        <p class="eyebrow">StreetLink Control Center</p>
+        <h1 id="dashboardTitle">Dashboard</h1>
+      </div>
+      <div class="topbar-actions">
+        <span id="roleBadge" class="pill"></span>
+        <button class="btn btn-secondary" id="logoutBtn" type="button">Logout</button>
+      </div>
+    </header>
+
+    <main class="dashboard-grid">
+      <aside class="card sidebar-card">
+        <section>
+          <h3>Profile</h3>
+          <div id="profilePanel" class="meta-stack"></div>
+        </section>
+        <section>
+          <h3>Notifications</h3>
+          <div id="notificationList" class="list-stack"></div>
+        </section>
+      </aside>
+
+      <section class="main-panel">
+        <section class="stats-grid" id="summaryCards"></section>
+
+        <section class="card dashboard-section">
+          <div class="section-head">
+            <h3>AI Recommendations</h3>
+          </div>
+          <div id="recommendationList" class="list-stack"></div>
+        </section>
+
+        <section class="card dashboard-section vendor-only">
+          <div class="section-head">
+            <h3>Search Products</h3>
+          </div>
+          <form id="searchForm" class="inline-form">
+            <input id="searchQuery" placeholder="Search product, category, supplier" />
+            <button class="btn btn-primary" type="submit">Search</button>
+          </form>
+          <div id="productList" class="grid-list"></div>
+        </section>
+
+        <section class="card dashboard-section vendor-only">
+          <div class="section-head">
+            <h3>Place Scheduled Micro-Order</h3>
+          </div>
+          <form id="orderForm" class="stack-form compact-form">
+            <label><span>Product ID</span><input id="orderProductId" type="number" required /></label>
+            <label><span>Quantity</span><input id="orderQuantity" type="number" min="1" required /></label>
+            <label><span>Scheduled For</span><input id="scheduledFor" type="datetime-local" /></label>
+            <label><span>Delivery Address</span><input id="deliveryAddress" /></label>
+            <label><span>Notes</span><textarea id="orderNotes"></textarea></label>
+            <button class="btn btn-primary" type="submit">Place Order</button>
+            <p id="orderMessage" class="form-message"></p>
+          </form>
+        </section>
+
+        <section class="card dashboard-section supplier-only">
+          <div class="section-head">
+            <h3>Add Inventory</h3>
+          </div>
+          <form id="productForm" class="stack-form compact-form">
+            <label><span>Name</span><input id="productName" required /></label>
+            <label><span>Category</span><input id="productCategory" required /></label>
+            <label><span>Unit</span><input id="productUnit" value="kg" /></label>
+            <label><span>Price</span><input id="productPrice" type="number" step="0.01" required /></label>
+            <label><span>Stock</span><input id="productStock" type="number" required /></label>
+            <label><span>Minimum Order Qty</span><input id="productMinQty" type="number" value="1" /></label>
+            <label><span>Description</span><textarea id="productDescription"></textarea></label>
+            <button class="btn btn-primary" type="submit">Save Product</button>
+            <p id="productMessage" class="form-message"></p>
+          </form>
+        </section>
+
+        <section class="card dashboard-section supplier-only">
+          <div class="section-head">
+            <h3>Your Inventory</h3>
+          </div>
+          <div id="supplierProductList" class="grid-list"></div>
+        </section>
+
+        <section class="card dashboard-section admin-only">
+          <div class="section-head">
+            <h3>Admin User Review</h3>
+          </div>
+          <div id="adminUserList" class="list-stack"></div>
+        </section>
+
+        <section class="card dashboard-section">
+          <div class="section-head">
+            <h3>Orders</h3>
+          </div>
+          <div id="orderList" class="list-stack"></div>
+        </section>
+
+        <section class="card dashboard-section">
+          <div class="section-head">
+            <h3>Payments</h3>
+          </div>
+          <div id="paymentList" class="list-stack"></div>
+        </section>
+
+        <section class="card dashboard-section">
+          <div class="section-head">
+            <h3>Messages</h3>
+          </div>
+          <form id="messageForm" class="inline-form wrap-form">
+            <input id="receiverId" type="number" placeholder="Receiver user ID" required />
+            <input id="messageText" placeholder="Send a supplier/vendor update" required />
+            <button class="btn btn-secondary" type="submit">Send</button>
+          </form>
+          <div id="messageList" class="list-stack"></div>
+        </section>
+
+        <section class="card dashboard-section vendor-only">
+          <div class="section-head">
+            <h3>Rate Delivered Supplier</h3>
+          </div>
+          <form id="ratingForm" class="inline-form wrap-form">
+            <input id="ratingOrderId" type="number" placeholder="Order ID" required />
+            <input id="ratingValue" type="number" min="1" max="5" placeholder="1-5" required />
+            <input id="ratingComment" placeholder="Comment (optional)" />
+            <button class="btn btn-secondary" type="submit">Submit Rating</button>
+          </form>
+          <p id="ratingMessage" class="form-message"></p>
+        </section>
+      </section>
+    </main>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>

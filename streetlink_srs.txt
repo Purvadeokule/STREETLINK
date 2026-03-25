@@ -1,0 +1,498 @@
+D.K.T.E. Society's Textile and Engineering Institute, Ichalkaranji .
+
+ (An Empowered Autonomous Institute, Affiliated to Shivaji University, Kolhapur)
+
+                 Department of Computer Science & Engineering
+                                         2025-26
+
+                 Project SRS and Design Document On
+
+StreetLink: A Raw Material Sourcing AI Platform for
+            Street Food Vendors in India
+
+                        Under The Guidance Of
+
+                        Prof. (Dr.) Y.M.Kamble
+
+                               Submitted By:
+
+1. 22UCS019             Parth Rajesh Buchade
+2. 22UCS039             Manthan Manoj Ghorpade
+3. 22UCS028             Purva Yogesh Deokule
+4. 22UCS015             Sakshi Sunil Bhosale
+5. 22UCS024             Om Abhay Chougule
+
+Prof.(Dr.) Y.M. Kamble  Prof. (Dr.) D.V.Kodavade
+   Project Guide           Head of Department
+                                  DECLARATION
+
+We hereby declare that, the project work report entitled "Streetlink :A raw Material Sourcing
+AL Platform for Street Food Vendors in India" which is being submitted to D.K.T.E.
+Society's Textile and Engineering Institute Ichalkaranji, affiliated to Shivaji University,
+Kolhapur is in partial fulfillment of degree B.Tech.(CSE). It is a bonafide report of the work
+carried out by us. The material contained in this report has not been submitted to any university
+or institution for the award of any degree. Further, we declare that we have not violated any of
+the provisions under Copyright and Piracy / Cyber / IPR Act amended from time to time.
+
+Title  Name                         PRN  Signature
+                               22UCS019
+Mr.    Parth Rajesh Buchade    22UCS039
+                               22UCS024
+Mr.    Manthan Manoj Ghorpade  22UCS028
+                               22UCS015
+Mr.    Om Abhay Chougule
+
+Miss Purva Yogesh Deokule
+
+Miss Sakshi Sunil Bhosale
+                                      INTRODUCTION
+
+In India, street food vending is not just a livelihood but a cultural phenomenon. Millions of vendors
+operate daily, serving affordable meals to workers, students, and families across cities and towns.
+Unlike established restaurants with formal supply chains, these vendors function on thin profit
+margins, limited storage space, and immediate cash flows. Their operations typically begin early
+in the morning, where sourcing raw materials--vegetables, grains, spices, oils, and perishables--is
+the first and most crucial step of the day.
+
+However, this sourcing process is often fragmented. Vendors usually depend on local wholesale
+markets or middlemen, where prices fluctuate daily based on demand, availability, and seasonality.
+Without bargaining power or bulk-purchasing capacity, street vendors end up paying higher prices for
+raw materials compared to restaurants or retailers. Additionally, quality is inconsistent, and delayed
+supply can disrupt their ability to prepare food on time--directly impacting sales.
+
+The supply chain ecosystem is therefore highly informal. Middlemen act as the bridge between
+suppliers and vendors, but this bridge is fragile--prone to exploitative pricing, hidden costs, and
+lack of transparency. In many cases, vendors purchase on credit from intermediaries, which deepens
+dependency and reduces bargaining freedom.
+
+A critical aspect here is trust. Street vendors prioritize suppliers who can deliver consistently, even if
+the price is slightly higher, because reliability is often more valuable than short-term savings. Yet, the
+absence of formal contracts or transparent platforms means this trust is vulnerable. Vendors frequently
+share experiences of being overcharged, supplied with lower-quality ingredients, or having deliveries
+delayed without notice.
+
+To fully understand this ecosystem, one must observe vendor routines, engage in conversations,
+and validate assumptions. A vendor's day often begins at dawn in crowded wholesale markets, where
+negotiation is constant, and time is scarce. Their pain points are not only about affordability but also
+about predictability, transparency, and efficiency in sourcing raw materials. The question then
+becomes: How can technology reshape this supply chain to provide vendors with stability, trust, and
+empowerment while making the ecosystem sustainable for suppliers too?
+                               PROBLEM DESCRIPTION
+
+Street food vendors form a crucial part of India's urban food ecosystem, providing affordable meals
+and sustaining millions of livelihoods. Yet, their biggest challenge lies in procuring raw materials.
+Unlike restaurants or retailers, vendors cannot purchase in bulk due to limited storage, low working
+capital, and reliance on daily sales. As a result, they remain dependent on local intermediaries or
+wholesale markets, where unstable and exploitative pricing further erodes already thin profit margins.
+In addition, vendors struggle with inconsistent quality of raw materials, which affects food standards
+and customer trust. Procurement itself is time-consuming, forcing them to spend hours in markets
+instead of managing their businesses. The lack of transparency in informal transactions, coupled with
+the absence of digital or analytical tools to track expenses, savings, or supplier reliability, leaves
+vendors with little control. This fragmented system ultimately traps them in low-profit cycles,
+restricting their growth and sustainability.
+
+                               PROBLEM STATEMENT
+
+To design and develop an application for street food vendors that addresses challenges in sourcing raw
+materials caused by fragmented supply chains, dependence on intermediaries, unstable and fluctuating
+prices, and lack of transaction transparency, by leveraging AI-driven analytics to provide insights and
+support smarter procurement decisions, ultimately improving profit margins and operational stability.
+                                         OBJECTIVES
+
+1. To create a digital platform connecting street food vendors directly with verified suppliers,
+eliminating middlemen for affordable, transparent, and trustworthy transactions.
+2. To support small, frequent, and scheduled raw material orders through a multilingual chatbot,
+enabling easy ordering and clear digital transaction records for vendors with limited digital literacy.
+3. To design a reliable, fast, scalable system with secure payments, fraud detection, and AI-driven
+analytics to enhance vendor trust, operational efficiency, and profitability.
+                                          SCOPE
+
+The software product to be developed is StreetLink ­ A Digital Procurement Platform for Street
+Food Vendors. StreetLink is a web and mobile-based application designed to bridge the gap
+between street food vendors and verified raw material suppliers. It leverages digital connectivity,
+data analytics, and AI-driven insights to simplify procurement, enhance transparency, and improve
+profitability for small vendors. The platform will enable vendors to directly connect with verified
+suppliers, compare prices, schedule deliveries, and manage expenses efficiently through a single
+interface.
+
+StreetLink will provide several core functionalities, including vendor­supplier connectivity, a
+secure digital procurement system, AI-powered insights for expense tracking and supplier
+reliability, and transparent transactions through digital payments. It will also allow scheduled
+micro-deliveries, ensuring vendors receive materials in smaller quantities based on their daily
+needs. Quality assurance will be maintained through verified supplier profiles, ratings, and
+certifications, while a personalized dashboard will offer real-time updates, analytics, and
+notifications. However, StreetLink will not handle physical logistics or deliveries directly; these
+operations will be managed through third-party partners. Additionally, it will not act as a general
+e-commerce platform but will focus specifically on procurement and vendor­supplier interaction.
+
+The application of StreetLink lies in creating a transparent and efficient procurement ecosystem
+for street food vendors and local suppliers. It will help vendors overcome major challenges such
+as unstable pricing, lack of transparency, and dependence on intermediaries by offering a digital
+alternative that ensures fair pricing, verified quality, and timely deliveries. The key benefits
+include cost efficiency through direct supplier access, improved transparency in transactions, time
+savings from automated ordering, consistent quality via supplier ratings, and overall digital
+empowerment for small vendors. The main objectives of StreetLink are to digitalize and streamline
+the raw material sourcing process, enhance trust and transparency, and use AI-based insights to
+help vendors make cost-effective decisions. The ultimate goals are to develop a scalable and user-
+friendly platform accessible via web and mobile devices, onboard at least 1,000 vendors and 500
+verified suppliers within the first year, reduce procurement costs by 15­20% for participating
+vendors, and promote digital financial inclusion by integrating secure online payment systems.
+                              PRODUCT PERSPECTIVE
+
+ Hardware Requirements
+
+ For End Users (Vendors and Suppliers):
+      Device: Smartphone (Android/iOS) or computer with internet access
+      Processor: Minimum 1.8 GHz dual-core
+      RAM: Minimum 2 GB (mobile) / 4 GB (desktop)
+      Storage: 200 MB free space for app installation
+
+ For Server Deployment:
+      Processor: Quad-core or higher (2.5 GHz or above)
+      RAM: Minimum 8 GB
+      Storage: 200 GB SSD or higher for data storage
+      Backup: Cloud backup solution or external storage system
+      Network: High-speed internet connection with minimum 100 Mbps bandwidth
+ Software Requirements
+
+ For End Users:
+      Operating System: Android 8.0 or above / iOS 13 or above / Windows 10+ (for web version)
+      Web Browser: Chrome, Edge, Firefox, or Safari (latest versions)
+      Mobile App Framework: React Native (for Android and iOS applications)
+
+ For Server-Side Development:
+      Operating System: Linux (Ubuntu 22.04 LTS or equivalent)
+      Backend Framework: Python (Flask / Django) or Node.js
+      Database: MongoDB / MySQL for structured and semi-structured data storage
+      Cloud Platform: AWS / Google Cloud / Azure for hosting and scalability
+      AI and Analytics: Python libraries (Pandas, NumPy, Scikit-learn) for insights and
+          recommendations
+      APIs and Integration: RESTful APIs for payment gateways, notifications, and logistics
+          services
+      Version Control: Git and GitHub for source code management
+
+ Dataset Requirements :
+
+    · AGMARKNET API ­ daily commodity prices (onions, potatoes, pulses, fruits, spices) ,
+
+     supplier-entered datasets ­ non-AGMARKNET items (milk, bread, sauces, eggs)
+
+     · Vendor transaction history ­ orders, costs, expenses
+
+     · Chatbot training dataset ­ intents in Hindi, Marathi, English
+                              SPECIFIC REQUIREMENTS
+
+ External Interfaces
+    Inputs
+    1. User Credentials: Username, password, email, or phone number for authentication and
+         registration.
+    2. Vendor Inputs: Product search queries, order placements, delivery schedules, and feedback
+         ratings.
+    3. Supplier Inputs: Product listings, price updates, inventory details, and order confirmation
+         data.
+    4. Admin Inputs: User verification data, system configuration updates, and report generation
+         commands.
+    5. Transaction Inputs: Payment details such as amount, method (UPI, card, wallet), and
+         confirmation tokens.
+    Outputs
+   1. Order Confirmations: Notifications and receipts confirming successful order placement.
+   2. Payment Receipts: Digital invoices and payment confirmations sent to both vendor and
+        supplier.
+   3. System Notifications: Alerts regarding delivery updates, price changes, or system messages.
+   4. Reports and Analytics: Graphs and summaries of vendor expenses, supplier performance, and
+        procurement history.
+   5. AI Recommendations: Cost-saving tips, reliable supplier suggestions, and demand forecasts
+        generated by the analytics engine.
+    External Interfaces
+     1. Payment Gateway Interface: Secure communication with UPI, debit/credit card, and digital
+          wallet systems.
+     2. Logistics API Interface: Integration with third-party micro-delivery or courier partners.
+     3. Notification Interface: SMS, email, and push notification systems for alerts and updates.
+     4. Database Interface: Connection to the cloud-based database for data storage and retrieval.
+ Functional Requirements
+1. User Authentication and Access Control
+
+          o The system shall allow users (vendors, suppliers, admins) to register and log in securely.
+          o The system shall verify credentials and restrict access based on user roles.
+2. Vendor Operations
+          o The system shall allow vendors to search for suppliers and products.
+          o The system shall enable vendors to compare product prices and quality ratings.
+          o The system shall allow vendors to place, edit, and cancel orders.
+          o The system shall maintain an order history for vendors.
+3. Supplier Operations
+          o The system shall allow suppliers to register and upload product details, prices, and
+
+              inventory levels.
+          o The system shall enable suppliers to view, confirm, and track vendor orders.
+          o The system shall allow suppliers to update stock availability in real time.
+4. Procurement and Transaction Management
+          o The system shall process secure online payments through integrated gateways.
+          o The system shall generate digital invoices and receipts for every transaction.
+          o The system shall update vendor and supplier records upon successful payment.
+5. AI Analytics and Insights
+          o The system shall analyze vendor purchase patterns and suggest cost-saving
+
+              recommendations.
+          o The system shall calculate supplier reliability based on delivery history and user
+
+              feedback.
+          o The system shall provide predictive analytics for demand and price trends.
+6. Notification and Communication
+          o The system shall send real-time notifications for order confirmations, dispatch, and
+
+              delivery updates.
+          o The system shall provide an in-app messaging feature for vendor­supplier
+
+              communication.
+7. Admin Management
+
+          o The system shall allow administrators to approve or block user accounts.
+          o The system shall monitor transactions and system performance.
+ Performance Requirements
+    1. The system shall support up to 1,000 simultaneous users (vendors and suppliers combined)
+         during normal operations.
+    2. The system shall be scalable to support up to 10,000 registered users.
+    3. The system shall respond to user queries within 3 seconds under normal load.
+    4. The system shall handle 100 transactions per minute during peak periods.
+    5. Data storage shall accommodate at least 500 GB of transactional and analytical data.
+    6. System uptime shall be maintained at 99.5% availability on a monthly basis.
+
+ Design Constraints
+    1. The system shall comply with industry-standard security protocols (SSL/TLS) for secure
+         communication.
+    2. The system shall use cloud-based deployment for scalability and cost efficiency.
+    3. The design shall be compatible with Android, iOS, and web browsers.
+    4. The database design shall ensure ACID properties for reliable transactions.
+    5. The project shall follow company policies for open-source library usage and data privacy
+         (GDPR/ISO compliance).
+    6. Hardware constraints include limited storage and processing power for mobile devices; thus,
+         the system must be lightweight and optimized.
+
+ Logical Database Requirements
+    1. The system will store and manage information such as user details (vendors, suppliers, and
+         admins), product and inventory data, order records, payment transactions, delivery details,
+         ratings, feedback, and AI-generated analytics results.
+    2. Order and transaction data will be accessed frequently on a daily basis, while analytics and
+         performance data will be processed periodically, either daily or weekly.
+    3. Vendors and suppliers will be connected through orders, each order will be associated with
+         specific products and transactions, and suppliers will be linked with inventory data and
+         customer ratings.
+    4. Every order must have a valid vendor and supplier ID to ensure consistency. Payment entries
+         will correspond to valid order IDs, and any deletion of user accounts will maintain referential
+         integrity across the database.
+    5. Transactional and order records will be retained for a period of five years for auditing and
+         compliance purposes, while temporary logs and analytics-related data will be stored for six
+         months before being automatically deleted.
+ Software System Attributes
+
+    1. The system shall ensure reliable operation with an uptime of 99.5%. All transactions shall be
+         atomic, consistent, isolated, and durable (ACID). Automatic backups and redundancy
+         mechanisms shall be implemented to prevent data loss.
+
+    2. The system shall be available 24/7 with minimal downtime. Failover and recovery
+         mechanisms shall be in place to restore services within 5 minutes of any interruption. Check
+         pointing will be used to resume operations after a crash.
+
+    3. The system shall use secure login with password encryption and SSL/TLS data transmission.
+         User roles and permissions will control access to sensitive data. The platform shall implement
+         regular vulnerability checks and follow data protection regulations (e.g., GDPR).
+
+    4. The software shall be modular and follow a layered architecture to simplify updates and
+         debugging. Documentation and version control shall be maintained using Git. Routine
+         maintenance operations shall not affect the availability of the live system.
+
+    5. The system shall be portable across different environments and devices. It will support web
+         browsers, Android, and iOS platforms. Minimal configuration shall be required to deploy on
+         different cloud services (AWS, Azure, GCP).
+                 SOFTWARE DESIGN DOCUMENT
+
+1.Class Diagram
+
+                 Fig.a) Class Diagram
+2. Object Diagram
+
+                                             Fig.b) Object Diagram
+3.Data-Flow_Diagram
+Level 0:
+
+                                    Fig.c) Data Flow Diagram-Level 0
+Level 1:
+                                             Fig.c) Data Flow Diagram-Level 1
+Level 2:
+
+                                    Fig.c) Data Flow Diagram-Level 2
+4.Collaboration Diagram
+                               Fig.d) Collaboration Diagram
+5. Sequence Diagram
+                                      Fig.e) Sequence Diagram
+6. Activity Diagram
+7.State-chart Diagram
+                               Fig.g) State Chart Diagram
+8. Component Diagram
+                               Fig.h) Component Diagram
+9.Deployment Diagram
+                           Fig.i) Deployment Diagram
+                     Algorithms for Functional Requirements
+
+1. User Registration & Authentication
+Input:
+User details ­ Name, Email, Phone Number, Password
+Algorithm:
+1. Start
+2. Accept user input (name, email, phone number, password)
+3. Validate input format (email pattern, phone number length, password strength)
+4. Check database for existing user
+
+         o If user exists  display "User already registered"  End
+5. Hash password using secure algorithm (e.g., bcrypt)
+6. Store user details in database
+7. On login request 
+
+         o Verify email and password
+         o If valid  generate authentication token
+         o Else  display "Invalid credentials"
+8. Allow password reset via email/SMS verification
+9. Maintain session tokens with expiration
+10. End
+Output:
+ Successful registration/login confirmation
+ Authentication token generated for session
+ Password securely stored
+    2. Profile Management
+    Input:
+    User ID, updated details (name, email, phone, photo, etc.)
+     Algorithm:
+    1. Start
+    2. Fetch user profile from database using user ID
+    3. If update request received 
+
+             o Validate new inputs
+             o Update records in database
+    4. If new profile picture provided  upload and save storage path
+    5. Log activity for analytics
+    6. End
+    Output:
+     Updated user profile details
+     Confirmation message for profile update
+3. Order Management
+    Input:
+    User ID, item list, address, quantity, payment preference
+    Algorithm:
+    1. Start
+    2. Accept new order request from user
+    3. Validate order details
+    4. Check inventory for availability
+             o If unavailable  notify user  End
+    5. Save order with status "Pending"
+    6. Update order status as process continues:
+             o Accepted  In Progress  Delivered
+7. Allow user to cancel or request refund if eligible
+8. Update database accordingly
+9. End
+Output:
+ Order confirmation and tracking ID
+ Updated order status in real-time
+4. AI / Matchmaking
+Input:
+ User location, service type, and request details
+ Algorithm:
+1. Start
+2. Receive location and service request
+3. Fetch list of available service providers
+4. Evaluate providers based on distance, rating, and workload
+5. Use AI or matching logic to find best provider
+6. Assign provider and update order with match details
+7. Notify both user and provider
+8. End
+Output:
+ Assigned service provider details
+ Real-time status update on matching
+5. Notifications
+Input:
+Event type (order update, reminder, etc.), user contact details
+Algorithm:
+1. Start
+2. Detect event trigger (order placed, accepted, in transit, etc.)
+    3. Generate notification message
+    4. Send via configured channels (push, SMS, email)
+    5. Log notification in system database
+    6. End
+    Output:
+     Notification sent to user
+     Log entry for analytics
+6. Payment Processing
+    Input:
+    Payment details ­ method (card, UPI, wallet), amount, order ID
+    Algorithm:
+    1. Start
+    2. Validate payment method and details
+    3. Calculate total = item cost + taxes + delivery + discounts
+    4. Send request to payment gateway (e.g., Razorpay)
+    5. Receive response:
+
+             o If success  update order as "Paid"
+             o If failure  notify user and retry
+    6. Record transaction details
+    7. End
+    Output:
+     Payment success/failure message
+     Updated order status and transaction log
+    7. Reviews and Ratings
+    Input:
+    User ID, service provider ID, rating (1­5), optional comment
+Algorithm:
+ 1. Start
+ 2. Accept rating and comment
+ 3. Validate rating (must be between 1­5)
+ 4. Store review in database
+ 5. Update average rating for provider
+ 6. Flag inappropriate reviews for moderation
+ 7. End
+ Output:
+  Review stored successfully
+  Updated average rating visible to users
+ 8. Reporting & Analytics
+ Input:
+ Order, payment, and delivery data from database
+ Algorithm:
+ 1. Start
+ 2. Fetch and aggregate data for selected period
+ 3. Calculate key metrics ­ total revenue, delivery times, etc.
+ 4. Generate reports (daily, weekly, monthly)
+ 5. Identify trends ­ peak times, top products, popular areas
+ 6. Display data on admin dashboard
+ 7. End
+ Output:
+  Analytical reports and visual insights
+  Performance summaries for admin
+9. Admin & Service Provider Management
+Input:
+Admin commands ­ add/remove provider, modify settings, view complaints
+Algorithm:
+1. Start
+2. Authenticate admin login
+3. Fetch service provider and user records
+4. Perform requested action:
+
+         o Add/remove provider
+         o Suspend or approve accounts
+         o Modify global settings (delivery fee, service area, etc.)
+5. Log every admin activity for audit
+6. End
+Output:
+ Updated system data
+ Confirmation message for each admin action
+                                  REFERENCES
+
+[1] P. Kewalramani and H. Khadilkar, "Heuristic for optimisation of dark store facility locations
+for quick commerce businesses," arXiv preprint arXiv:2312.11494, pp. 1­12, 2023.
+
+[2] Redseer Consulting, "The Rise of Quick Commerce in India," Industry Report, pp. 1­15,
+2021. [Online].
+
+[3] T. S. De, P. Singh, and A. Patel, "A machine learning and empirical Bayesian approach for
+predictive buying in B2B e-commerce," arXiv preprint arXiv:2403.07843, pp. 1­10, 2024.
+
+[4] ICMR India, "Udaan: Building an Alternative Distribution Network for Small & Medium
+Businesses," Case Study, pp. 1­8, 2020. [Online].
+

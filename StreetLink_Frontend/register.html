@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StreetLink | Register</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="auth-shell">
+    <main class="auth-layout register-layout">
+      <section class="auth-copy">
+        <a href="index.html" class="back-link">Back to home</a>
+        <h1>Create your StreetLink account</h1>
+        <p>Vendors can start ordering immediately. Supplier accounts go to admin review for verification and quality control.</p>
+      </section>
+      <section class="card auth-card">
+        <h2>Register</h2>
+        <form id="registerForm" class="stack-form">
+          <label><span>Name</span><input id="name" required /></label>
+          <label><span>Email</span><input id="registerEmail" type="email" required /></label>
+          <label><span>Phone</span><input id="phone" required /></label>
+          <label><span>Business Name</span><input id="businessName" /></label>
+          <label><span>Location</span><input id="location" placeholder="Ichalkaranji, Kolhapur..." /></label>
+          <label>
+            <span>Preferred Language</span>
+            <select id="preferredLanguage">
+              <option>English</option>
+              <option>Hindi</option>
+              <option>Marathi</option>
+            </select>
+          </label>
+          <label>
+            <span>Role</span>
+            <select id="role">
+              <option value="vendor">Vendor</option>
+              <option value="supplier">Supplier</option>
+            </select>
+          </label>
+          <label><span>Password</span><input id="registerPassword" type="password" required /></label>
+          <button class="btn btn-primary" type="submit">Create Account</button>
+          <p id="registerMessage" class="form-message"></p>
+        </form>
+      </section>
+    </main>
+    <script src="js/app.js"></script>
+  </body>
+</html>
